@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG_comprehensive_HFA_model_part1",
-  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during non-REM sleep, collected to support the development of a comprehensive model of high-frequency activity (HFA). It accompanies a forthcoming publication by Hatano and colleagues. Data were recorded at institutions in the United States and Japan.",
+  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during non-REM sleep from patients undergoing invasive monitoring. It was used to build a comprehensive model of high-frequency activity (HFA) in Hatano et al. (in press). Data are organized in BIDS format with channel and electrode information.",
   "methods_description": "Intracranial EEG data were recorded during non-REM sleep. Recordings were conducted at multiple clinical sites including Wayne State University, Tohoku University, and the National Center of Neurology and Psychiatry, with ethics approval from institutional review boards at each location.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -89,10 +89,6 @@
     },
     {
       "funder_name": "Japan Society for the Promotion of Science",
-      "award_number": "202560628"
-    },
-    {
-      "funder_name": "Japan Society for the Promotion of Science",
       "award_number": "JP19K09494"
     },
     {
@@ -112,8 +108,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "06fcd04fcfae10ae16b6b9808ea5f196d0545f3b464d18c851223627e8734e12"
+  "source_hash": "721af79189e7365a55c130f200b6c948f5553cef5f09139c381b9a50ff6e423e"
 }
